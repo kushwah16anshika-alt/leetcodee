@@ -511,6 +511,7 @@
 | [0380-insert-delete-getrandom-o1](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0380-insert-delete-getrandom-o1) |
 | [0398-random-pick-index](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0398-random-pick-index) |
 | [0412-fizz-buzz](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0412-fizz-buzz) |
+| [0441-arranging-coins](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0509-fibonacci-number) |
@@ -552,6 +553,7 @@
 | [0278-first-bad-version](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0349-intersection-of-two-arrays) |
+| [0441-arranging-coins](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0441-arranging-coins) |
 | [0456-132-pattern](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0456-132-pattern) |
 | [0493-reverse-pairs](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0540-single-element-in-a-sorted-array) |
