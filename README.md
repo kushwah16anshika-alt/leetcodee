@@ -56,6 +56,7 @@
 | [0392-is-subsequence](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0455-assign-cookies) |
 | [0541-reverse-string-ii](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0541-reverse-string-ii) |
+| [0777-swap-adjacent-in-lr-string](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0844-backspace-string-compare](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0844-backspace-string-compare) |
 | [0870-advantage-shuffle](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0870-advantage-shuffle) |
 | [0881-boats-to-save-people](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0881-boats-to-save-people) |
@@ -164,6 +165,7 @@
 | [0678-valid-parenthesis-string](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0678-valid-parenthesis-string) |
 | [0686-repeated-string-match](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0686-repeated-string-match) |
 | [0748-shortest-completing-word](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0748-shortest-completing-word) |
+| [0777-swap-adjacent-in-lr-string](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0844-backspace-string-compare](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0844-backspace-string-compare) |
 | [0936-stamping-the-sequence](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0936-stamping-the-sequence) |
 | [0990-satisfiability-of-equality-equations](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0990-satisfiability-of-equality-equations) |
