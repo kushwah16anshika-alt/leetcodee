@@ -1007,6 +1007,7 @@
 | [0183-customers-who-never-order](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0183-customers-who-never-order) |
 | [0584-find-customer-referee](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0595-big-countries) |
+| [1667-fix-names-in-a-table](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/1873-calculate-special-bonus) |
