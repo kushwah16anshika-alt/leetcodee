@@ -1009,6 +1009,7 @@
 | [0595-big-countries](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0595-big-countries) |
 | [1683-invalid-tweets](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/1757-recyclable-and-low-fat-products) |
+| [1873-calculate-special-bonus](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/1873-calculate-special-bonus) |
 ## Bracket Sequences
 |  |
 | ------- |
