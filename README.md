@@ -16,6 +16,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0138-copy-list-with-random-pointer) |
 | [0146-lru-cache](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0148-sort-list) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0641-design-circular-deque](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0641-design-circular-deque) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -739,6 +740,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0543-diameter-of-binary-tree) |
 | [0623-add-one-row-to-tree](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0623-add-one-row-to-tree) |
@@ -897,6 +899,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0146-lru-cache) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Iterator
 |  |
 | ------- |
