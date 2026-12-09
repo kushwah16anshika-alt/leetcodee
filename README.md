@@ -270,6 +270,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0274-h-index) |
+| [0275-h-index-ii](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0275-h-index-ii) |
 | [0283-move-zeroes](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0303-range-sum-query-immutable) |
@@ -561,6 +562,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0268-missing-number) |
+| [0275-h-index-ii](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0275-h-index-ii) |
 | [0278-first-bad-version](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0349-intersection-of-two-arrays) |
