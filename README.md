@@ -1028,6 +1028,7 @@
 | [0181-employees-earning-more-than-their-managers](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0182-duplicate-emails](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0183-customers-who-never-order) |
+| [0197-rising-temperature](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0197-rising-temperature) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0584-find-customer-referee](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0595-big-countries) |
