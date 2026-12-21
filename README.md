@@ -1048,6 +1048,7 @@
 | [1683-invalid-tweets](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/1873-calculate-special-bonus) |
+| [1934-confirmation-rate](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/1934-confirmation-rate) |
 ## Bracket Sequences
 |  |
 | ------- |
