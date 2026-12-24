@@ -529,6 +529,7 @@
 | [0224-basic-calculator](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0224-basic-calculator) |
 | [0268-missing-number](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0326-power-of-three) |
 | [0380-insert-delete-getrandom-o1](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0380-insert-delete-getrandom-o1) |
 | [0398-random-pick-index](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0398-random-pick-index) |
@@ -1060,6 +1061,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
