@@ -367,6 +367,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3875-construct-uniform-parity-array-i) |
 | [3904-smallest-stable-index-ii](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3904-smallest-stable-index-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Hash Table
 |  |
@@ -607,6 +608,7 @@
 | [2256-minimum-average-difference](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3364-minimum-positive-sum-subarray) |
 | [3904-smallest-stable-index-ii](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Greedy
 |  |
 | ------- |
