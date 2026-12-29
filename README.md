@@ -358,6 +358,7 @@
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3364-minimum-positive-sum-subarray) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3693-climbing-stairs-ii](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3693-climbing-stairs-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -511,6 +512,7 @@
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3693-climbing-stairs-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Math
@@ -690,6 +692,7 @@
 | [0191-number-of-1-bits](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0389-find-the-difference) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Backtracking
 |  |
 | ------- |
@@ -944,6 +947,7 @@
 | [1584-min-cost-to-connect-all-points](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/1584-min-cost-to-connect-all-points) |
 | [2097-valid-arrangement-of-pairs](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/2097-valid-arrangement-of-pairs) |
 | [3203-find-minimum-diameter-after-merging-two-trees](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3203-find-minimum-diameter-after-merging-two-trees) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -1103,4 +1107,12 @@
 |  |
 | ------- |
 | [0398-random-pick-index](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/0398-random-pick-index) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kushwah16anshika-alt/leetcodee/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
